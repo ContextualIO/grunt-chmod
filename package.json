@@ -41,5 +41,8 @@
     "grunt-contrib-clean": "^2.0.1",
     "grunt-contrib-jshint": "^3.2.0",
     "grunt-contrib-nodeunit": "^5.0.0"
+  },
+  "resolutions": {
+    "**/jshint/minimatch": "^3.1.5"
   }
 }
